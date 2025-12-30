@@ -1,0 +1,304 @@
+/* ================= GLOBAL ================= */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #0a0a0f, #1b1b2f);
+  color: #fff;
+}
+
+.page-title {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #6C63FF;
+  font-weight: 700;
+  font-size: 28px;
+}
+
+/* ================= BUTTONS ================= */
+.btn-purple {
+  background: linear-gradient(90deg, #6C63FF, #C77DFF);
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: 0.25s ease;
+}
+.btn-purple:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 18px rgba(108, 99, 255, 0.5);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid #ccc;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  color: white;
+}
+
+/* ================= AUTH FORMS ================= */
+.center-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.form-card {
+  width: 380px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 15px;
+  padding: 35px;
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.2);
+  box-shadow: 0 0 18px rgba(155,0,255,0.4);
+}
+
+.form-card h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #b84fff;
+}
+
+.input-box {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.15);
+  border: none;
+  color: white;
+  outline: none;
+}
+
+/* ================= DASHBOARD ================= */
+.dash-btn {
+  background: #6C63FF;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 17px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.dash-btn:hover {
+  background: #5A52D4;
+  transform: scale(1.05);
+}
+
+/* ================= POLICY CARDS ================= */
+.policy-card {
+  background: rgba(255,255,255,0.96);
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.18);
+  border: 2px solid transparent;
+  transition: all 0.35s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+}
+
+.policy-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 18px 45px rgba(108,99,255,0.35);
+}
+
+.policy-card.selected {
+  border-color: #6C63FF;
+  box-shadow: 0 0 0 2px rgba(108,99,255,0.25),
+              0 20px 45px rgba(108,99,255,0.45);
+}
+
+/* Cheapest badge */
+.cheapest-badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: linear-gradient(90deg, #6C63FF, #C77DFF);
+  color: white;
+  padding: 5px 10px;
+  font-size: 12px;
+  font-weight: 700;
+  border-radius: 8px;
+}
+
+/* Policy text */
+.policy-card h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #3b2fc9;
+  margin-bottom: 6px;
+}
+
+.provider-name {
+  font-size: 13px;
+  color: #514e4e;
+}
+
+.policy-info p {
+  margin: 6px 0;
+  color: #333;
+  font-size: 14px;
+}
+
+.policy-price {
+  font-size: 18px;
+  font-weight: 700;
+  color: rgb(72, 70, 70);
+  margin-top: 8px;
+}
+
+.policy-benefits {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #444;
+  background: lightgrey;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+/* Card footer */
+.policy-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 14px;
+}
+
+.compare-check {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #333;
+}
+
+
+/* ================= WARNINGS ================= */
+.compare-warning {
+  text-align: center;
+  color: #eab308;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+/* ================= STICKY COMPARE BAR ================= */
+.compare-bar {
+  position: sticky;
+  bottom: 20px;
+  margin-top: 30px;
+  background: linear-gradient(90deg, #6C63FF, #C77DFF);
+  padding: 14px 20px;
+  border-radius: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  box-shadow: 0 10px 30px rgba(108, 99, 255, 0.35);
+}
+
+/* ================= COMPARE TABLE ================= */
+.compare-wrapper {
+  max-width: 1100px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 14px;
+  padding: 20px;
+}
+
+.compare-table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #222;
+}
+
+.compare-table th {
+  background: #f3f0ff;
+  color: #4c1d95;
+  padding: 14px;
+  font-weight: 700;
+  text-align: left;
+}
+
+.compare-table td {
+  padding: 14px;
+  border-bottom: 1px solid #eee;
+  font-size: 15px;
+}
+
+/* ================= CALCULATOR ================= */
+.calc-card {
+  width: 380px;
+  margin: 0 auto;
+  background:white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 4px 20px rgba(108, 99, 255, 0.2);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.calc-input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #bfbfbf;
+  background: #f9f9ff;
+  font-size: 15px;
+}
+
+.result-text {
+  margin-top: 15px;
+  padding: 10px;
+  text-align: center;
+  background: #e9e4ff;
+  color: #6C63FF;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+/* ================= MESSAGES ================= */
+.msg-error {
+  color: red;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.msg-success {
+  color: #22c55e;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+.form-actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+
+.form-actions button {
+  width: 160px;
+}
+.page-desc {
+  text-align: center;
+  font-size: 15px;
+  color: #c7c7ff;
+  margin-bottom: 20px;
+}
+
+
+/* ================= ANIMATION ================= */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
